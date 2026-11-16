@@ -39,6 +39,38 @@ EOD;
             </div>
             
             <div class="grid-3 mt-5">
+                <!-- Featured Blog Card (Can Coughing cause Hernia in Children?) -->
+                <div class="card fade-in-up" style="padding: 0; overflow: hidden;">
+                    <div style="height: 200px; overflow: hidden;">
+                        <img src="assets/images/blog/can-coughing-cause-hernia-in-children.jpg" alt="Can Coughing cause Hernia in Children?" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div style="padding: 25px;">
+                        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px;">
+                            <span style="color: var(--secondary-teal); font-weight: 600; font-size: 0.85rem;">Pediatric Surgery</span>
+                            <span style="color: #777; font-size: 0.8rem;"><i class="fas fa-calendar-alt"></i> 13 Nov 2026</span>
+                        </div>
+                        <h3 style="font-size: 1.2rem; line-height: 1.4;">Can Coughing cause Hernia in Children?</h3>
+                        <p class="mt-2" style="font-size: 0.9rem; color: #555;">Learn why coughing unmasks congenital pediatric hernias, groin bulge symptoms, emergency signs, and expert surgical care by Dr. Sujit Chowdhary...</p>
+                        <a href="blog/can-coughing-cause-hernia-in-children.php" class="btn btn-outline mt-3" style="padding: 8px 15px; font-size: 0.9rem;">Read More</a>
+                    </div>
+                </div>
+
+                <!-- Featured Blog Card (Is Biliary Atresia Genetic?) -->
+                <div class="card fade-in-up" style="padding: 0; overflow: hidden;">
+                    <div style="height: 200px; overflow: hidden;">
+                        <img src="assets/images/blog/is-biliary-atresia-genetic.jpg" alt="Is Biliary Atresia Genetic? {2026 Guide}" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div style="padding: 25px;">
+                        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px;">
+                            <span style="color: var(--secondary-teal); font-weight: 600; font-size: 0.85rem;">Pediatric Surgery</span>
+                            <span style="color: #777; font-size: 0.8rem;"><i class="fas fa-calendar-alt"></i> 06 Nov 2026</span>
+                        </div>
+                        <h3 style="font-size: 1.2rem; line-height: 1.4;">Is Biliary Atresia Genetic? {2026 Guide}</h3>
+                        <p class="mt-2" style="font-size: 0.9rem; color: #555;">Learn whether biliary atresia is genetic, recurrence risks for future children, susceptibility genes, syndromic forms like BASM, and expert treatment in Delhi...</p>
+                        <a href="blog/is-biliary-atresia-genetic.php" class="btn btn-outline mt-3" style="padding: 8px 15px; font-size: 0.9rem;">Read More</a>
+                    </div>
+                </div>
+
                 <!-- Featured Blog Card (Can Hirschsprung's Disease be Cured?) -->
                 <div class="card fade-in-up" style="padding: 0; overflow: hidden;">
                     <div style="height: 200px; overflow: hidden;">
