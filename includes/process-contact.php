@@ -5,6 +5,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
     $email = isset($_POST['email']) ? trim(filter_var($_POST['email'], FILTER_SANITIZE_EMAIL)) : '';
     $phone = isset($_POST['phone']) ? trim(filter_var($_POST['phone'], FILTER_SANITIZE_SPECIAL_CHARS)) : '';
     $message = isset($_POST['message']) ? trim(filter_var($_POST['message'], FILTER_SANITIZE_SPECIAL_CHARS)) : '';
+    $dpdp_consent = isset($_POST['dpdp_consent']) ? 'Granted by Parent/Lawful Guardian (DPDP Act, 2023)' : 'Not Recorded';
 
     $to = "sujitchowdhary@hotmail.com";
     $subject = "New Contact / Appointment Request from " . ($name ?: "Website Visitor");
@@ -12,7 +13,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
     $headers .= "Reply-To: " . ($email ?: "no-reply@drsujitchowdhary.com") . "\r\n";
     $headers .= "Content-Type: text/plain; charset=UTF-8\r\n";
 
-    $body = "Name: $name\nEmail: $email\nPhone: $phone\n\nMessage:\n$message\n";
+    $body = "Name: $name\nEmail: $email\nPhone: $phone\nDPDP Consent: $dpdp_consent\nTimestamp: " . date('Y-m-d H:i:s') . "\n\nMessage:\n$message\n";
 
     if (function_exists('mail') && !empty($to)) {
         @mail($to, $subject, $body, $headers);

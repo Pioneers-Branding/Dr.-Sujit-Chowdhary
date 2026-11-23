@@ -39,6 +39,38 @@ EOD;
             </div>
             
             <div class="grid-3 mt-5">
+                <!-- Featured Blog Card (Does Insurance Cover Hypospadias Surgery?) -->
+                <div class="card fade-in-up" style="padding: 0; overflow: hidden;">
+                    <div style="height: 200px; overflow: hidden;">
+                        <img src="assets/images/blog/does-insurance-cover-hypospadias-surgery.jpg" alt="Does Insurance Cover Hypospadias Surgery?" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div style="padding: 25px;">
+                        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px;">
+                            <span style="color: var(--secondary-teal); font-weight: 600; font-size: 0.85rem;">Pediatric Urology</span>
+                            <span style="color: #777; font-size: 0.8rem;"><i class="fas fa-calendar-alt"></i> 23 Nov 2026</span>
+                        </div>
+                        <h3 style="font-size: 1.2rem; line-height: 1.4;">Does Insurance Cover Hypospadias Surgery?</h3>
+                        <p class="mt-2" style="font-size: 0.9rem; color: #555;">Learn how health insurance and mediclaim in India cover pediatric hypospadias surgery, IRDAI guidelines, cashless approvals, and essential documentation...</p>
+                        <a href="blog/does-insurance-cover-hypospadias-surgery.php" class="btn btn-outline mt-3" style="padding: 8px 15px; font-size: 0.9rem;">Read More</a>
+                    </div>
+                </div>
+
+                <!-- Featured Blog Card (Can Brain Tumor in Child Can be Cured? {In 2026}) -->
+                <div class="card fade-in-up" style="padding: 0; overflow: hidden;">
+                    <div style="height: 200px; overflow: hidden;">
+                        <img src="assets/images/blog/can-brain-tumor-in-child-can-be-cured.jpg" alt="Can Brain Tumor in Child Can be Cured? {In 2026}" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div style="padding: 25px;">
+                        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px;">
+                            <span style="color: var(--secondary-teal); font-weight: 600; font-size: 0.85rem;">Pediatric Oncology</span>
+                            <span style="color: #777; font-size: 0.8rem;"><i class="fas fa-calendar-alt"></i> 18 Nov 2026</span>
+                        </div>
+                        <h3 style="font-size: 1.2rem; line-height: 1.4;">Can Brain Tumor in Child Can be Cured? {In 2026}</h3>
+                        <p class="mt-2" style="font-size: 0.9rem; color: #555;">Discover 2026 childhood brain tumor survival rates, cure potential by tumor type, image-guided microsurgery, molecular therapies, and pediatric tumor care in Delhi...</p>
+                        <a href="blog/can-brain-tumor-in-child-can-be-cured.php" class="btn btn-outline mt-3" style="padding: 8px 15px; font-size: 0.9rem;">Read More</a>
+                    </div>
+                </div>
+
                 <!-- Featured Blog Card (Can Coughing cause Hernia in Children?) -->
                 <div class="card fade-in-up" style="padding: 0; overflow: hidden;">
                     <div style="height: 200px; overflow: hidden;">

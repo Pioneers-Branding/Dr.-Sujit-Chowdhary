@@ -537,6 +537,14 @@ EOD;
                     <div class="form-group mb-3">
                         <textarea placeholder="Tell us about your child's condition or ultrasound report" rows="4" class="form-control" required name="message"></textarea>
                     </div>
+                    <div class="form-group mb-3 dpdp-consent-group" style="text-align: left;">
+                        <div class="form-check" style="display: flex; align-items: flex-start; gap: 10px; margin-top: 5px;">
+                            <input type="checkbox" name="dpdp_consent" id="dpdp_consent" class="form-check-input" required style="margin-top: 4px; cursor: pointer; flex-shrink: 0;">
+                            <label for="dpdp_consent" class="form-check-label" style="font-size: 0.82rem; color: #475569; line-height: 1.45; cursor: pointer;">
+                                I confirm that I am the parent/lawful guardian and give voluntary consent to process the submitted personal data for medical consultation &amp; communication in accordance with the <a href="<?php echo $path_prefix; ?>privacy-policy.php" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation();" style="color: var(--primary-blue); font-weight: 600; text-decoration: underline;">Privacy Policy (DPDP Act, 2023)</a>.
+                            </label>
+                        </div>
+                    </div>
                     <button type="submit" class="btn btn-primary w-100">Request Call Back</button>
                 </form>
             </div>
