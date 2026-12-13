@@ -27,6 +27,23 @@ $css_version = file_exists(__DIR__ . '/../css/index.css') ? filemtime(__DIR__ . 
     <meta http-equiv="Expires" content="0">
     <title><?php echo htmlspecialchars($page_title); ?></title>
     <meta name="description" content="<?php echo htmlspecialchars($meta_description); ?>">
+<?php
+$page_path = '/' . ltrim(str_replace('/index.php', '/', $_SERVER['SCRIPT_NAME'] ?? '/'), '/');
+$page_url = 'https://drsujitchowdhary.com' . $page_path;
+$head_extra = $extra_head ?? '';
+?>
+<?php if (stripos($head_extra, 'rel="canonical"') === false): ?>
+    <link rel="canonical" href="<?php echo htmlspecialchars($page_url); ?>">
+<?php endif; ?>
+    <meta property="og:type" content="<?php echo strpos($page_path, '/blog/') === 0 ? 'article' : 'website'; ?>">
+    <meta property="og:site_name" content="Dr. Sujit Chowdhary">
+    <meta property="og:url" content="<?php echo htmlspecialchars($page_url); ?>">
+    <meta property="og:title" content="<?php echo htmlspecialchars($page_title); ?>">
+    <meta property="og:description" content="<?php echo htmlspecialchars($meta_description); ?>">
+    <meta property="og:image" content="https://drsujitchowdhary.com/assets/images/logo.png">
+<?php if (stripos($head_extra, 'ld+json') === false): ?>
+    <script type="application/ld+json"><?php echo json_encode(['@context' => 'https://schema.org', '@type' => 'MedicalWebPage', 'url' => $page_url, 'name' => $page_title, 'description' => $meta_description, 'about' => ['@type' => 'Physician', '@id' => 'https://drsujitchowdhary.com/#physician', 'name' => 'Dr. Sujit Chowdhary', 'url' => 'https://drsujitchowdhary.com/']], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE); ?></script>
+<?php endif; ?>
     <!-- Favicon -->
     <link rel="icon" type="image/png" href="<?php echo $path_prefix; ?>assets/images/favicon.png">
     <link rel="shortcut icon" href="<?php echo $path_prefix; ?>favicon.ico" type="image/x-icon">

@@ -2,6 +2,13 @@
     RewriteEngine On
     RewriteBase /
 
+    # BP: one address, https without www
+    RewriteCond %{HTTP_HOST} ^www\.drsujitchowdhary\.com$ [NC]
+    RewriteRule ^(.*)$ https://drsujitchowdhary.com/$1 [R=301,L]
+    # BP: helper scripts are not pages
+    RewriteRule ^(scratch|open-design)(/|$) - [R=404,L]
+    RewriteRule ^([a-z_0-9]+\.(js|ps1)|router\.php)$ - [R=404,L]
+
     # 301 Redirect /index.php to https://drsujitchowdhary.com/
     RewriteCond %{THE_REQUEST} ^[A-Z]{3,9}\ /index\.php\ HTTP/
     RewriteRule ^index\.php$ https://drsujitchowdhary.com/ [R=301,L]
@@ -115,8 +122,9 @@
     # Redirect compound .php/ URLs to homepage
     RewriteRule ^[A-Za-z0-9_'-]+\.php/.+$ https://drsujitchowdhary.com/ [R=301,L,NC]
 
+    RewriteRule ^International-Patients\.php$ https://drsujitchowdhary.com/international-patients.php [R=301,L]
     # Redirect legacy condition/procedure .php and .html files to homepage
-    RewriteRule ^(Esophageal-Subtitution|Duplex-Pelvicalyceal|Pediatric-urodynamics|Biliary-Atresia|Robotic|Urology|Exstrophy-epispadias|Hirschsprung'?s-Disease|anorectal-malformation|Pediatric-Laparoscopy|EHBA|Pelvic-ureteric|Conjoined-twin-surgery|Circumcision|Pediatric-urology|Urinary-Tract|Thoracoscopic-surgery|Testis-undescended|International-Patients|Hypsopadias|Undescended-testis|Hernia-and-Hydrocele|Neuropathic-bladder|Testicular-Torsion|daycare-surgery|Antenatal-Hydronephrosis|Cholechodd-cyst|Hydronephrosis|Urinary-stone|Rectourethral-Fistula|Disorder-of-sexual-differentiation|Vesicoureteric)\.php$ https://drsujitchowdhary.com/ [R=301,L,NC]
+    RewriteRule ^(Esophageal-Subtitution|Duplex-Pelvicalyceal|Pediatric-urodynamics|Biliary-Atresia|Robotic|Urology|Exstrophy-epispadias|Hirschsprung'?s-Disease|anorectal-malformation|Pediatric-Laparoscopy|EHBA|Pelvic-ureteric|Conjoined-twin-surgery|Circumcision|Pediatric-urology|Urinary-Tract|Thoracoscopic-surgery|Testis-undescended|Hypsopadias|Undescended-testis|Hernia-and-Hydrocele|Neuropathic-bladder|Testicular-Torsion|daycare-surgery|Antenatal-Hydronephrosis|Cholechodd-cyst|Hydronephrosis|Urinary-stone|Rectourethral-Fistula|Disorder-of-sexual-differentiation|Vesicoureteric)\.php$ https://drsujitchowdhary.com/ [R=301,L,NC]
     RewriteRule ^service-hirschsprung\.html$ https://drsujitchowdhary.com/ [R=301,L,NC]
 
     # Redirect legacy assets/reviews files (.xlsx, .xls, extensionless) to homepage
@@ -139,4 +147,8 @@
         Header set Pragma "no-cache"
         Header set Expires "0"
     </FilesMatch>
+</IfModule>
+
+<IfModule mod_headers.c>
+Header always set Strict-Transport-Security "max-age=31536000"
 </IfModule>
