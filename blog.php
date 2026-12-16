@@ -39,6 +39,22 @@ EOD;
             </div>
             
             <div class="grid-3 mt-5">
+                <!-- Featured Blog Card (Is Hypospadias Surgery Painful?) -->
+                <div class="card fade-in-up" style="padding: 0; overflow: hidden;">
+                    <div style="height: 200px; overflow: hidden;">
+                        <img src="assets/images/blog/is-hypospadias-surgery-painful.jpg" alt="Is Hypospadias Surgery Painful?" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div style="padding: 25px;">
+                        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px;">
+                            <span style="color: var(--secondary-teal); font-weight: 600; font-size: 0.85rem;">Pediatric Urology</span>
+                            <span style="color: #777; font-size: 0.8rem;"><i class="fas fa-calendar-alt"></i> 12 Dec 2026</span>
+                        </div>
+                        <h3 style="font-size: 1.2rem; line-height: 1.4;">Is Hypospadias Surgery Painful?</h3>
+                        <p class="mt-2" style="font-size: 0.9rem; color: #555;">Discover how pediatric anesthesia, caudal nerve blocks, and gentle home care keep hypospadias surgery virtually pain-free for infants and young boys...</p>
+                        <a href="blog/is-hypospadias-surgery-painful.php" class="btn btn-outline mt-3" style="padding: 8px 15px; font-size: 0.9rem;">Read More</a>
+                    </div>
+                </div>
+
                 <!-- Featured Blog Card (Can Biliary Atresia be Cured? {Key Facts}) -->
                 <div class="card fade-in-up" style="padding: 0; overflow: hidden;">
                     <div style="height: 200px; overflow: hidden;">
