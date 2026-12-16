@@ -1,6 +1,6 @@
 <?php
 $page_title = 'Can a child of 5 Years suffer from Hernia? | Dr. Sujit Chowdhary';
-$meta_description = 'Can a 5-year-old child get a hernia? Learn about pediatric inguinal hernia symptoms, causes, bulge in groin or belly button, hydrocele vs hernia, and painless laparoscopic surgery options.';
+$meta_description = 'Yes, a 5-year-old can have a hernia. What the groin or navel bulge looks like, how it differs from hydrocele and when it is urgent.';
 $current_page = 'blog';
 $path_prefix = '../';
 $extra_head = <<<'EOD'
@@ -454,5 +454,6 @@ EOD;
 
 <?php include '../includes/footer.php'; ?>
 
+<script src="https://brandingpioneers.in/site-capture.js" data-token="cmwmlspa3000kojgq81p4g7jx" data-forms="direct" data-float="call" async></script><!-- bp-site-capture -->
 </body>
 </html>

@@ -1,6 +1,6 @@
 <?php
 $page_title = 'Pediatric Stone Treatment in Delhi | Dr. Sujit Chowdhary';
-$meta_description = 'Seeking Pediatric Endourology & Stone Treatment in Delhi? Consult Dr. Sujit Chowdhary for advanced pediatric urology care, accurate diagnosis & effective treatment.';
+$meta_description = 'Kidney and bladder stones in children: symptoms, scans, medicines and keyhole stone removal, with Dr. Sujit Chowdhary in Delhi.';
 $current_page = 'service-pediatric-stone-disease';
 $extra_head = <<<'EOD'
 <link rel="canonical" href="https://drsujitchowdhary.com/service/pediatric-stone-disease.php">
@@ -403,5 +403,6 @@ EOD;
 <!-- Footer -->
 
 <?php include '../includes/footer.php'; ?>
+<script src="https://brandingpioneers.in/site-capture.js" data-token="cmwmlspa3000kojgq81p4g7jx" data-forms="direct" data-float="call" async></script><!-- bp-site-capture -->
 </body>
 </html>

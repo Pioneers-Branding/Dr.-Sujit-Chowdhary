@@ -1,6 +1,6 @@
 <?php
 $page_title = 'How did you know Your Child has a Brain Tumor?';
-$meta_description = 'How did you know your child has a brain tumor? Learn early warning signs, morning headache vomiting patterns, vision balance issues, diagnostic steps, and expert pediatric tumor care.';
+$meta_description = 'Morning headache with vomiting, balance trouble and vision changes: early signs of a brain tumor in a child and the tests that follow.';
 $current_page = 'blog';
 $path_prefix = '../';
 $extra_head = <<<'EOD'
@@ -459,5 +459,6 @@ EOD;
 
 <!-- Footer -->
 <?php include '../includes/footer.php'; ?>
+<script src="https://brandingpioneers.in/site-capture.js" data-token="cmwmlspa3000kojgq81p4g7jx" data-forms="direct" data-float="call" async></script><!-- bp-site-capture -->
 </body>
 </html>

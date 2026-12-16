@@ -1,6 +1,6 @@
 <?php
-$page_title = 'Bladder Exstrophy & Epispadias Treatment in Delhi | Dr. Sujit Chowdhary';
-$meta_description = 'Seeking Bladder Exstrophy & Epispadias Treatment in Delhi? Consult Dr. Sujit Chowdhary for advanced pediatric urology care, accurate diagnosis & effective treatment.';
+$page_title = 'Bladder Exstrophy Treatment in Delhi | Dr. Sujit Chowdhary';
+$meta_description = 'Bladder exstrophy and epispadias in newborns: first care after birth, staged repair, continence and long-term follow-up.';
 $current_page = 'service-exstrophy-epispadias';
 $extra_head = <<<'EOD'
 <link rel="canonical" href="https://drsujitchowdhary.com/service/exstrophy-epispadias.php">
@@ -403,5 +403,6 @@ EOD;
 <!-- Footer -->
 
 <?php include '../includes/footer.php'; ?>
+<script src="https://brandingpioneers.in/site-capture.js" data-token="cmwmlspa3000kojgq81p4g7jx" data-forms="direct" data-float="call" async></script><!-- bp-site-capture -->
 </body>
 </html>

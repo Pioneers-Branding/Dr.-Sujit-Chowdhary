@@ -1,6 +1,6 @@
 <?php
 $page_title = 'International Patients | Dr. Sujit Chowdhary';
-$meta_description = 'Learn more about Dr. Sujit Chowdhary, his experience, awards, and dedication to pediatric surgery.';
+$meta_description = 'How families from outside India can send reports, plan travel and arrange a consultation with Dr. Sujit Chowdhary in New Delhi.';
 $current_page = 'intl';
 $extra_head = <<<'EOD'
 <style>
@@ -239,5 +239,6 @@ EOD;
 <!-- Footer -->
 
 <?php include 'includes/footer.php'; ?>
+<script src="https://brandingpioneers.in/site-capture.js" data-token="cmwmlspa3000kojgq81p4g7jx" data-forms="direct" data-float="call" async></script><!-- bp-site-capture -->
 </body>
 </html>

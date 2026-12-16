@@ -1,6 +1,6 @@
 <?php
-$page_title = 'Renal Tumor (Wilms Tumor) Treatment in Delhi | Dr. Sujit Chowdhary';
-$meta_description = 'Seeking Renal Tumor (Wilms Tumor) Treatment in Delhi? Consult Dr. Sujit Chowdhary for advanced pediatric surgical care, accurate diagnosis & effective treatment.';
+$page_title = 'Wilms Tumor Treatment in Delhi | Dr. Sujit Chowdhary';
+$meta_description = 'Wilms tumor and other kidney tumors in children: first signs, scans, surgery and how treatment is planned with the cancer team.';
 $current_page = 'service-renal-tumor';
 $extra_head = <<<'EOD'
 <link rel="canonical" href="https://drsujitchowdhary.com/service/renal-tumor.php">
@@ -404,5 +404,6 @@ EOD;
 <!-- Footer -->
 
 <?php include '../includes/footer.php'; ?>
+<script src="https://brandingpioneers.in/site-capture.js" data-token="cmwmlspa3000kojgq81p4g7jx" data-forms="direct" data-float="call" async></script><!-- bp-site-capture -->
 </body>
 </html>

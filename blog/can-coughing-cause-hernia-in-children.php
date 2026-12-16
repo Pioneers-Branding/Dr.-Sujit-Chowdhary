@@ -1,6 +1,6 @@
 <?php
 $page_title = 'Can Coughing cause Hernia in Children?';
-$meta_description = 'Can coughing cause hernia in children? Learn why coughing unmasks congenital pediatric hernias, groin bulge symptoms, emergency signs, and expert surgical care by Dr. Sujit Chowdhary.';
+$meta_description = 'Coughing does not create a hernia in a child, but it can make a hidden one show. What the bulge looks like and when it is urgent.';
 $current_page = 'blog';
 $path_prefix = '../';
 $extra_head = <<<'EOD'
@@ -469,5 +469,6 @@ EOD;
 
 <?php include '../includes/footer.php'; ?>
 
+<script src="https://brandingpioneers.in/site-capture.js" data-token="cmwmlspa3000kojgq81p4g7jx" data-forms="direct" data-float="call" async></script><!-- bp-site-capture -->
 </body>
 </html>

@@ -502,5 +502,6 @@ EOD;
 
 <?php include '../includes/footer.php'; ?>
 
+<script src="https://brandingpioneers.in/site-capture.js" data-token="cmwmlspa3000kojgq81p4g7jx" data-forms="direct" data-float="call" async></script><!-- bp-site-capture -->
 </body>
 </html>

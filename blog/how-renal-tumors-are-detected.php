@@ -1,6 +1,6 @@
 <?php
 $page_title = 'How Renal Tumors are detected? {2026 Guide}';
-$meta_description = 'Learn how renal tumors are detected in children. Discover early symptoms, ultrasound and CT imaging, diagnostic protocols, and expert kidney care in this 2026 guide.';
+$meta_description = 'How kidney tumors in children are found: the belly lump parents notice, ultrasound, CT and the steps before treatment.';
 $current_page = 'blog';
 $path_prefix = '../';
 $extra_head = <<<'EOD'
@@ -467,5 +467,6 @@ EOD;
 
 <!-- Footer -->
 <?php include '../includes/footer.php'; ?>
+<script src="https://brandingpioneers.in/site-capture.js" data-token="cmwmlspa3000kojgq81p4g7jx" data-forms="direct" data-float="call" async></script><!-- bp-site-capture -->
 </body>
 </html>

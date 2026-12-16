@@ -1,6 +1,6 @@
 <?php
 $page_title = 'Can Biliary Atresia be Cured? {Key Facts}';
-$meta_description = 'Can Biliary Atresia be Cured? {Key Facts} - Learn how early Kasai surgery and pediatric liver transplant cure biliary atresia, survival rates, warning signs, and Biliary Atresia Treatment in Delhi.';
+$meta_description = 'What early Kasai surgery and liver transplant can do for a baby with biliary atresia, and the warning signs parents should not wait on.';
 $current_page = 'blog';
 $path_prefix = '../';
 $extra_head = <<<'EOD'
@@ -531,5 +531,6 @@ EOD;
 
 <!-- Footer -->
 <?php include '../includes/footer.php'; ?>
+<script src="https://brandingpioneers.in/site-capture.js" data-token="cmwmlspa3000kojgq81p4g7jx" data-forms="direct" data-float="call" async></script><!-- bp-site-capture -->
 </body>
 </html>

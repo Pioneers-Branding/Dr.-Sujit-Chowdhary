@@ -1,6 +1,6 @@
 <?php
 $page_title = 'How to Recognize Adrenal Tumor Symptoms in Children?';
-$meta_description = 'Learn how to recognize adrenal tumor symptoms in children, including hormonal signs, Cushing syndrome, high blood pressure, abdominal mass, and expert pediatric oncology care.';
+$meta_description = 'Early puberty signs, high blood pressure, weight change or a belly lump: how adrenal tumors can show in children.';
 $current_page = 'blog';
 $path_prefix = '../';
 $extra_head = <<<'EOD'
@@ -462,5 +462,6 @@ EOD;
 
 <!-- Footer -->
 <?php include '../includes/footer.php'; ?>
+<script src="https://brandingpioneers.in/site-capture.js" data-token="cmwmlspa3000kojgq81p4g7jx" data-forms="direct" data-float="call" async></script><!-- bp-site-capture -->
 </body>
 </html>

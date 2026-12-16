@@ -1,6 +1,6 @@
 <?php
 $page_title = 'Privacy Policy (DPDP Act, 2023) | Dr. Sujit Chowdhary';
-$meta_description = 'Official Privacy Policy of Dr. Sujit Chowdhary in compliance with India\'s Digital Personal Data Protection (DPDP) Act, 2023. Transparent healthcare data processing, parental consent, user rights & grievance redressal.';
+$meta_description = 'Official Privacy Policy of Dr. Sujit Chowdhary in compliance with India\'s Digital Personal Data Protection (DPDP) Act, 2023.';
 $current_page = 'privacy-policy';
 $path_prefix = '';
 $extra_head = <<<'EOD'
@@ -270,5 +270,6 @@ EOD;
 <!-- Footer -->
 <?php include 'includes/footer.php'; ?>
 
+<script src="https://brandingpioneers.in/site-capture.js" data-token="cmwmlspa3000kojgq81p4g7jx" data-forms="direct" data-float="call" async></script><!-- bp-site-capture -->
 </body>
 </html>

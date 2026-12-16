@@ -1,6 +1,6 @@
 <?php
 $page_title = 'How Did You Know Your Child Had Cancer?';
-$meta_description = 'How did you know your child had cancer? Learn the early signs of childhood cancer, persistent red flags parents notice first, diagnostic steps, and expert Pediatric Cancer treatment in Delhi.';
+$meta_description = 'Signs of childhood cancer that parents often notice first, which ones need a doctor soon, and the tests used to find the cause.';
 $current_page = 'blog';
 $path_prefix = '../';
 $extra_head = <<<'EOD'
@@ -538,5 +538,6 @@ EOD;
 
 <!-- Footer -->
 <?php include '../includes/footer.php'; ?>
+<script src="https://brandingpioneers.in/site-capture.js" data-token="cmwmlspa3000kojgq81p4g7jx" data-forms="direct" data-float="call" async></script><!-- bp-site-capture -->
 </body>
 </html>

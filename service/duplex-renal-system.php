@@ -1,6 +1,6 @@
 <?php
-$page_title = 'Pediatric Duplex Renal System Treatment in Delhi | Dr. Sujit Chowdhary';
-$meta_description = 'Seeking Pediatric Duplex Renal System Treatment in Delhi? Consult Dr. Sujit Chowdhary for advanced pediatric urology care, accurate diagnosis & effective treatment.';
+$page_title = 'Duplex Kidney Treatment in Delhi | Dr. Sujit Chowdhary';
+$meta_description = 'A duplex kidney has two drainage tubes instead of one. When a child needs tests, when watching is enough and when surgery helps.';
 $current_page = 'service-duplex-renal-system';
 $extra_head = <<<'EOD'
 <link rel="canonical" href="https://drsujitchowdhary.com/service/duplex-renal-system.php">
@@ -403,5 +403,6 @@ EOD;
 <!-- Footer -->
 
 <?php include '../includes/footer.php'; ?>
+<script src="https://brandingpioneers.in/site-capture.js" data-token="cmwmlspa3000kojgq81p4g7jx" data-forms="direct" data-float="call" async></script><!-- bp-site-capture -->
 </body>
 </html>

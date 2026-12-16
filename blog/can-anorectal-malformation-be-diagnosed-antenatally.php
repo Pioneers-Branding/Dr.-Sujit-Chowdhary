@@ -1,6 +1,6 @@
 <?php
-$page_title = 'Can Anorectal Malformation be diagnosed Antenatally? | Dr. Sujit Chowdhary';
-$meta_description = 'Can Anorectal Malformation (ARM) be diagnosed antenatally before birth? Learn key ultrasound signs, fetal MRI, VACTERL link, and expert guidance by Dr. Sujit Chowdhary.';
+$page_title = 'Can Anorectal Malformation Be Found Before Birth?';
+$meta_description = 'What ultrasound and fetal MRI can and cannot show about anorectal malformation before birth, and what happens after delivery.';
 $current_page = 'blog';
 $path_prefix = '../';
 $extra_head = <<<'EOD'
@@ -504,5 +504,6 @@ EOD;
 
 <?php include '../includes/footer.php'; ?>
 
+<script src="https://brandingpioneers.in/site-capture.js" data-token="cmwmlspa3000kojgq81p4g7jx" data-forms="direct" data-float="call" async></script><!-- bp-site-capture -->
 </body>
 </html>

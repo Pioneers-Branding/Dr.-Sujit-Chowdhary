@@ -1,6 +1,6 @@
 <?php
 $page_title = 'Can Brain Tumor in Child Can be Cured? {In 2026}';
-$meta_description = 'Can Brain Tumor in Child Can be Cured? {In 2026} - Learn pediatric brain tumor cure rates, survival statistics by tumor type, microsurgery, molecular therapies, and pediatric tumor care in Delhi.';
+$meta_description = 'What decides the outlook for a child with a brain tumor: the type, its position, surgery, and treatment after surgery.';
 $current_page = 'blog';
 $path_prefix = '../';
 $extra_head = <<<'EOD'
@@ -575,5 +575,6 @@ EOD;
 
 <!-- Footer -->
 <?php include '../includes/footer.php'; ?>
+<script src="https://brandingpioneers.in/site-capture.js" data-token="cmwmlspa3000kojgq81p4g7jx" data-forms="direct" data-float="call" async></script><!-- bp-site-capture -->
 </body>
 </html>

@@ -1,6 +1,6 @@
 <?php
 $page_title = 'Does Insurance Cover Hypospadias Surgery?';
-$meta_description = 'Does insurance cover hypospadias surgery? Learn how health insurance and mediclaim in India cover pediatric hypospadias repair, IRDAI guidelines, cashless claims, documents, and exclusions.';
+$meta_description = 'How health insurance in India usually treats hypospadias repair, what to ask your insurer and the papers to keep ready.';
 $current_page = 'blog';
 $path_prefix = '../';
 $extra_head = <<<'EOD'
@@ -606,5 +606,6 @@ EOD;
 
 <!-- Footer -->
 <?php include '../includes/footer.php'; ?>
+<script src="https://brandingpioneers.in/site-capture.js" data-token="cmwmlspa3000kojgq81p4g7jx" data-forms="direct" data-float="call" async></script><!-- bp-site-capture -->
 </body>
 </html>

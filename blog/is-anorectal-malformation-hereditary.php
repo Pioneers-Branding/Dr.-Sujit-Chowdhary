@@ -1,5 +1,5 @@
 <?php
-$page_title = 'Is Anorectal Malformation Hereditary? {Complete Guide} | Dr. Sujit Chowdhary';
+$page_title = 'Is Anorectal Malformation Hereditary? A Guide for Parents';
 $meta_description = 'Is Anorectal Malformation hereditary? Learn recurrence risks, genetic causes, Currarino syndrome, VACTERL link, and expert guidance by Dr. Sujit Chowdhary.';
 $current_page = 'blog';
 $path_prefix = '../';
@@ -457,5 +457,6 @@ EOD;
 
 <?php include '../includes/footer.php'; ?>
 
+<script src="https://brandingpioneers.in/site-capture.js" data-token="cmwmlspa3000kojgq81p4g7jx" data-forms="direct" data-float="call" async></script><!-- bp-site-capture -->
 </body>
 </html>

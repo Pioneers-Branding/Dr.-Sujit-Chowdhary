@@ -1,6 +1,6 @@
 <?php
-$page_title = 'Pediatric Hirschsprung Disease Treatment in Delhi | Dr. Sujit Chowdhary';
-$meta_description = 'Seeking Pediatric Hirschsprung Disease Treatment in Delhi? Consult Dr. Sujit Chowdhary for advanced pediatric surgical care, accurate diagnosis & effective treatment.';
+$page_title = 'Hirschsprung Disease Treatment Delhi | Dr. Sujit Chowdhary';
+$meta_description = 'Hirschsprung disease causes severe constipation or a swollen belly in babies. Signs, biopsy, pull-through surgery and follow-up.';
 $current_page = 'service-hirschsprung';
 $extra_head = <<<'EOD'
 <link rel="canonical" href="https://drsujitchowdhary.com/service/hirschsprung.php">
@@ -405,5 +405,6 @@ EOD;
 <!-- Footer -->
 
 <?php include '../includes/footer.php'; ?>
+<script src="https://brandingpioneers.in/site-capture.js" data-token="cmwmlspa3000kojgq81p4g7jx" data-forms="direct" data-float="call" async></script><!-- bp-site-capture -->
 </body>
 </html>

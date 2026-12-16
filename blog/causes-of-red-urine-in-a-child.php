@@ -1,6 +1,6 @@
 <?php
 $page_title = 'Causes of Red Urine in a Child? {Complete Guide}';
-$meta_description = 'Discover what causes red urine in a child, including benign dietary causes, urinary tract infections, kidney stones, and causes of red blood cells in urine (hematuria).';
+$meta_description = 'Beetroot, infection, stones or blood: what can turn a child’s urine red, and which signs mean you should see a doctor the same day.';
 $current_page = 'blog';
 $path_prefix = '../';
 $extra_head = <<<'EOD'
@@ -559,5 +559,6 @@ EOD;
 
 <!-- Footer -->
 <?php include '../includes/footer.php'; ?>
+<script src="https://brandingpioneers.in/site-capture.js" data-token="cmwmlspa3000kojgq81p4g7jx" data-forms="direct" data-float="call" async></script><!-- bp-site-capture -->
 </body>
 </html>

@@ -1,6 +1,6 @@
 <?php
 $page_title = 'How to Recognize Urological problems in Newborns?';
-$meta_description = 'Learn how to recognize urological problems in newborns, including visual diaper signs, weak urine stream, scrotal swelling, hypospadias, UTIs, and expert pediatric urology care.';
+$meta_description = 'Signs in the nappy and at bath time that a newborn may have a urology problem: weak stream, scrotal swelling, fever and more.';
 $current_page = 'blog';
 $path_prefix = '../';
 $extra_head = <<<'EOD'
@@ -565,5 +565,6 @@ EOD;
 
 <!-- Footer -->
 <?php include '../includes/footer.php'; ?>
+<script src="https://brandingpioneers.in/site-capture.js" data-token="cmwmlspa3000kojgq81p4g7jx" data-forms="direct" data-float="call" async></script><!-- bp-site-capture -->
 </body>
 </html>

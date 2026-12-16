@@ -1,6 +1,6 @@
 <?php
-$page_title = 'Our Blog & Insights | Dr. Sujit Chowdhary';
-$meta_description = 'Learn more about Dr. Sujit Chowdhary, his experience, awards, and dedication to pediatric surgery.';
+$page_title = 'Pediatric Urology Blog for Parents | Dr. Sujit Chowdhary';
+$meta_description = 'Plain answers for parents on hernia, kidney swelling, urine infections, hypospadias and other childhood conditions.';
 $current_page = 'blog';
 $extra_head = <<<'EOD'
 <style>
@@ -379,5 +379,6 @@ EOD;
 <!-- Footer -->
 
 <?php include 'includes/footer.php'; ?>
+<script src="https://brandingpioneers.in/site-capture.js" data-token="cmwmlspa3000kojgq81p4g7jx" data-forms="direct" data-float="call" async></script><!-- bp-site-capture -->
 </body>
 </html>

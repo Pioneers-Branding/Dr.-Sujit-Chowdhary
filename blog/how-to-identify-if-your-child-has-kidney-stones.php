@@ -1,6 +1,6 @@
 <?php
 $page_title = 'How to Identify if Your Child Has Kidney Stones?';
-$meta_description = 'Learn how to identify if your child has kidney stones. Discover age-specific symptoms in toddlers and teens, red flags, causes, diagnosis, and pediatric treatment.';
+$meta_description = 'Kidney stone signs in toddlers and older children, the red flags that need urgent care, and how doctors confirm a stone.';
 $current_page = 'blog';
 $path_prefix = '../';
 $extra_head = <<<'EOD'
@@ -533,5 +533,6 @@ EOD;
 
 <!-- Footer -->
 <?php include '../includes/footer.php'; ?>
+<script src="https://brandingpioneers.in/site-capture.js" data-token="cmwmlspa3000kojgq81p4g7jx" data-forms="direct" data-float="call" async></script><!-- bp-site-capture -->
 </body>
 </html>

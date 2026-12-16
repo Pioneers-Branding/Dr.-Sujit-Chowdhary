@@ -1,6 +1,6 @@
 <?php
 $page_title = 'Child Bladder Infection Symptoms: Signs Parents Should Know';
-$meta_description = 'Learn about child bladder infection symptoms, including burning urination, daytime wetting accidents, cloudy urine, causes, diagnostic tests, and expert pediatric UTI treatment.';
+$meta_description = 'Burning, sudden wetting, cloudy urine or fever: bladder infection signs in children, the tests needed and when to see a doctor.';
 $current_page = 'blog';
 $path_prefix = '../';
 $extra_head = <<<'EOD'
@@ -549,5 +549,6 @@ EOD;
 
 <!-- Footer -->
 <?php include '../includes/footer.php'; ?>
+<script src="https://brandingpioneers.in/site-capture.js" data-token="cmwmlspa3000kojgq81p4g7jx" data-forms="direct" data-float="call" async></script><!-- bp-site-capture -->
 </body>
 </html>

@@ -1,6 +1,6 @@
 <?php
-$page_title = 'Urinary Tract Infection (UTI) Treatment in Delhi | Dr. Sujit Chowdhary';
-$meta_description = 'Seeking Urinary Tract Infection (UTI) Treatment in Delhi? Consult Dr. Sujit Chowdhary for advanced pediatric urology care, accurate diagnosis & effective treatment.';
+$page_title = 'Child UTI Treatment in Delhi | Dr. Sujit Chowdhary';
+$meta_description = 'Repeated urine infections in a child need a cause. Symptoms by age, urine tests, scans and when to see a pediatric urologist.';
 $current_page = 'service-uti';
 $extra_head = <<<'EOD'
 <link rel="canonical" href="https://drsujitchowdhary.com/service/uti.php">
@@ -420,5 +420,6 @@ EOD;
 <!-- Footer -->
 
 <?php include '../includes/footer.php'; ?>
+<script src="https://brandingpioneers.in/site-capture.js" data-token="cmwmlspa3000kojgq81p4g7jx" data-forms="direct" data-float="call" async></script><!-- bp-site-capture -->
 </body>
 </html>

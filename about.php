@@ -1,6 +1,6 @@
 <?php
-$page_title = 'About Dr. Sujit Chowdhary';
-$meta_description = 'Learn more about Dr. Sujit Chowdhary, his experience, awards, and dedication to pediatric surgery.';
+$page_title = 'About Dr. Sujit Chowdhary | Pediatric Urologist in Delhi';
+$meta_description = 'Training, experience and memberships of Dr. Sujit Chowdhary, a pediatric surgeon and urologist practising in New Delhi.';
 $current_page = 'about';
 $extra_head = <<<'EOD'
 <style>
@@ -128,5 +128,6 @@ EOD;
     <!-- Footer -->
 
 <?php include 'includes/footer.php'; ?>
+<script src="https://brandingpioneers.in/site-capture.js" data-token="cmwmlspa3000kojgq81p4g7jx" data-forms="direct" data-float="call" async></script><!-- bp-site-capture -->
 </body>
 </html>

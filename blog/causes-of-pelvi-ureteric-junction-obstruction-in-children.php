@@ -1,6 +1,6 @@
 <?php
 $page_title = 'Causes of Pelvi Ureteric Junction Obstruction in Children';
-$meta_description = 'Learn the primary causes of Pelvi Ureteric Junction Obstruction in children, including intrinsic muscle defects, crossing vessels, symptoms, and modern treatments.';
+$meta_description = 'Why the kidney outlet gets blocked in children: narrow muscle segments, crossing vessels, the symptoms to watch and the tests used.';
 $current_page = 'blog';
 $path_prefix = '../';
 $extra_head = <<<'EOD'
@@ -581,5 +581,6 @@ EOD;
 
 <!-- Footer -->
 <?php include '../includes/footer.php'; ?>
+<script src="https://brandingpioneers.in/site-capture.js" data-token="cmwmlspa3000kojgq81p4g7jx" data-forms="direct" data-float="call" async></script><!-- bp-site-capture -->
 </body>
 </html>
