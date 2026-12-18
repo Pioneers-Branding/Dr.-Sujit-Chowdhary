@@ -1,6 +1,6 @@
 <?php
 $page_title = 'Pediatric Urologist in Meerut: Dr. Sujit Chowdhary';
-$meta_description = 'Consult Dr. Sujit Chowdhary, leading Pediatric Urologist & Surgeon for families in Meerut. Advanced robotic, laparoscopic & reconstructive care at Apollo Hospital.';
+$meta_description = 'Consult Dr. Sujit Chowdhary, leading Pediatric Urologist & Surgeon for families in Meerut.';
 $current_page = 'location-meerut';
 $path_prefix = '';
 $extra_head = <<<'EOD'

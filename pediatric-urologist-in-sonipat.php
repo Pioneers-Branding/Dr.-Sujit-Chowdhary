@@ -1,6 +1,6 @@
 <?php
 $page_title = 'Pediatric Urologist in Sonipat: Dr. Sujit Chowdhary';
-$meta_description = 'Consult Dr. Sujit Chowdhary, leading Pediatric Urologist & Surgeon for families in Sonipat. Advanced robotic, laparoscopic & reconstructive care at Apollo Hospital.';
+$meta_description = 'Consult Dr. Sujit Chowdhary, leading Pediatric Urologist & Surgeon for families in Sonipat.';
 $current_page = 'location-sonipat';
 $path_prefix = '';
 $extra_head = <<<'EOD'

@@ -1,6 +1,6 @@
 <?php
 $page_title = 'Pediatric Urologist in Ghaziabad: Dr. Sujit Chowdhary';
-$meta_description = 'Consult Dr. Sujit Chowdhary, leading Pediatric Urologist & Surgeon for families in Ghaziabad. Advanced robotic, laparoscopic & reconstructive care at Apollo Hospital.';
+$meta_description = 'Consult Dr. Sujit Chowdhary, leading Pediatric Urologist & Surgeon for families in Ghaziabad.';
 $current_page = 'location-ghaziabad';
 $path_prefix = '';
 $extra_head = <<<'EOD'

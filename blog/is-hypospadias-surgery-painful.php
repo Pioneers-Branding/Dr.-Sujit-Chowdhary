@@ -1,6 +1,6 @@
 <?php
 $page_title = 'Is Hypospadias Surgery Painful?';
-$meta_description = 'Is Hypospadias Surgery Painful? Learn how pediatric anesthesia, caudal nerve blocks, and gentle recovery keep your child comfortable, plus Hypospadias Treatment in Delhi.';
+$meta_description = 'Is Hypospadias Surgery Painful? Learn how pediatric anesthesia, caudal nerve blocks, and gentle recovery keep your child comfortable.';
 $current_page = 'blog';
 $path_prefix = '../';
 $extra_head = <<<'EOD'

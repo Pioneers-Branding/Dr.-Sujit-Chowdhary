@@ -1,6 +1,6 @@
 <?php
 $page_title = 'Pediatric Urologist in Noida: Dr. Sujit Chowdhary';
-$meta_description = 'Consult Dr. Sujit Chowdhary, leading Pediatric Urologist & Surgeon for families in Noida. Advanced robotic, laparoscopic & reconstructive care at Apollo Hospital.';
+$meta_description = 'Consult Dr. Sujit Chowdhary, leading Pediatric Urologist & Surgeon for families in Noida.';
 $current_page = 'location-noida';
 $path_prefix = '';
 $extra_head = <<<'EOD'

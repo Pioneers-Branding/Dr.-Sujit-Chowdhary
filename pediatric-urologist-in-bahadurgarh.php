@@ -1,6 +1,6 @@
 <?php
 $page_title = 'Pediatric Urologist in Bahadurgarh: Dr. Sujit Chowdhary';
-$meta_description = 'Consult Dr. Sujit Chowdhary, leading Pediatric Urologist & Surgeon for families in Bahadurgarh. Advanced robotic, laparoscopic & reconstructive care at Apollo Hospital.';
+$meta_description = 'Consult Dr. Sujit Chowdhary, leading Pediatric Urologist & Surgeon for families in Bahadurgarh.';
 $current_page = 'location-bahadurgarh';
 $path_prefix = '';
 $extra_head = <<<'EOD'
